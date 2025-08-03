@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Friendship Day!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Initial Enter Screen -->
+<div id="enter-screen" style="position:fixed;top:0;left:0;width:100%;height:100%;background:#000;display:flex;justify-content:center;align-items:center;z-index:1000;">
+  <button id="enter-btn" style="padding:20px 40px;font-size:1.5rem;background:#ff66a3;color:white;border:none;border-radius:15px;cursor:pointer;">Enter</button>
+</div>
+<div id="main-content" style="display:none;"></div>
+  <div class="slideshow-container" id="slideshow"></div>
+
+  <!-- Overlay text without dark background -->
+  <div class="overlay-text">
+    <h1>💛 Happy Friendship Day 💛</h1>
+    
+    <p class="main-msg">
+    From the laughs we shared to the lessons you've given,<br />
+    each moment with you has been special.<br />
+    Here's to a journey filled with even more joy and success.<br />
+    ❤️ Many more memories to come ❤️
+    </p>
+    <h2 class="signature">— Manish Kumar</h2>
+    <button onclick="showHearts()">💖 Tap to Shower Love</button>
+    <div id="hearts"></div>
+  </div>
+</div>
+  <!-- Background music -->
+  <audio autoplay loop id="bg-music">
+    <source src="audio/music.mp3" type="audio/mpeg" />
+    Your browser does not support the audio element.
+  </audio>
+<script>
+  // Show main content on "Enter" button click
+  document.getElementById("enter-btn").addEventListener("click", () => {
+    document.getElementById("enter-screen").style.display = "none";
+    document.getElementById("main-content").style.display = "block";
+  });
+</script>
+  <script src="script.js"></script>
+</body>
+</html>
